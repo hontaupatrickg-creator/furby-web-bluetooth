@@ -14,8 +14,8 @@
         ]
     },
     { 
-        "file": "djcon.dlc", 
-        "title": "DJ personality (don't try) ",
+        "file": "ENG.DLC", 
+        "title": "personality (don't try) ",
         "buttons": [
             { "title": "DJ (don't try) ", "action": [75,0,4,4] }
         ]
