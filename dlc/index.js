@@ -1,16 +1,16 @@
 [
     { 
         "file": "chilli.dlc", 
-        "title": "Chilli ",
+        "title": "Chilli (english only) ",
         "buttons": [
-            { "title": "Chilli ", "action": [75,0,4,4] }
+            { "title": "Chilli ", "action": [75,0,1,2] }
         ]
     },
     { 
         "file": "context.dlc", 
-        "title": "context logo ",
+        "title": "context logo (english only) ",
         "buttons": [
-            { "title": "Logo ", "action": [75,0,4,4] }
+            { "title": "Logo ", "action": [75,0,1,1] }
         ]
     },
     { 
@@ -22,24 +22,24 @@
     },
     { 
         "file": "hacked.dlc", 
-        "title": "HACKED",
+        "title": "HACKED (english only)",
         "buttons": [
-            { "title": "Hacked 1", "action": [75,0,3,4] },
-            { "title": "Hacked 2", "action": [75,0,4,4] }
+            { "title": "Hacked 1", "action": [75,0,2,0] },
+            { "title": "Hacked 2", "action": [75,0,1,0] }
         ]
     },
     {
         "file": " ", 
         "title": " ",
         "buttons": [
-            { "title": " ", "action": [75,0,1,3] }
+            { "title": " ", "action": [75,0,0,2] }
         ]
     },
     {
-        "file": "tu002560.dlc", 
-        "title": "Pirate Personality",
+        "file": " ", 
+        "title": " ",
         "buttons": [
-            { "title": "Pirate ", "action": [75,0,1,3] }
+            { "title": "Pirate ", "action": [75,0,0,3] }
         ]
     }
 ]
