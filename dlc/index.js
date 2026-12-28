@@ -14,7 +14,7 @@
         ]
     },
     { 
-        "file": "furby_ru_full140.dlc", 
+        "file": "fpeRU.dlc", 
         "title": "FPE (russian only) ",
         "buttons": [
             { "title": "FPE ", "action": [75,0,0,1] }
