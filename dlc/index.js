@@ -14,10 +14,10 @@
         ]
     },
     { 
-        "file": "ENG.DLC", 
-        "title": "personality (don't try) ",
+        "file": "furby_ru_full140.dlc", 
+        "title": "FPE (russian only) ",
         "buttons": [
-            { "title": "DJ (don't try) ", "action": [75,0,4,4] }
+            { "title": "FPE (russian only) ", "action": [75,0,0,1] }
         ]
     },
     { 
@@ -29,10 +29,10 @@
         ]
     },
     {
-        "file": "nosmile.dlc", 
-        "title": "no smile",
+        "file": " ", 
+        "title": " ",
         "buttons": [
-            { "title": "fakesmile ", "action": [75,0,1,3] }
+            { "title": " ", "action": [75,0,1,3] }
         ]
     },
     {
