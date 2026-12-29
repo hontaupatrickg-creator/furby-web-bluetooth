@@ -29,7 +29,7 @@
         ]
     },
     {
-        "file": "BADAP.dlc ", 
+        "file": "BADAP.dlc", 
         "title": "Bad apple (russian only) ",
         "buttons": [
             { "title": "BAD APPLE ", "action": [73,0,0,1] }
