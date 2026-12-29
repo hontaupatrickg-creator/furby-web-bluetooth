@@ -17,7 +17,7 @@
         "file": "fpeRUS.dlc", 
         "title": "FPE (russian only) ",
         "buttons": [
-            { "title": "FPE ", "action": [73,0,0,0] }
+            { "title": "FPE ", "action": [75,0,0,0] }
         ]
     },
     { 
