@@ -29,10 +29,10 @@
         ]
     },
     {
-        "file": " ", 
-        "title": " ",
+        "file": "BADAP.dlc ", 
+        "title": "Bad apple (russian only) ",
         "buttons": [
-            { "title": " ", "action": [75,0,0,2] }
+            { "title": "BAD APPLE ", "action": [75,0,0,2] }
         ]
     },
     {
