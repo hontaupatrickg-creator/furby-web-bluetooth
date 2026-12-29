@@ -32,7 +32,7 @@
         "file": "BADAP.dlc ", 
         "title": "Bad apple (russian only) ",
         "buttons": [
-            { "title": "BAD APPLE ", "action": [75,0,0,2] }
+            { "title": "BAD APPLE ", "action": [73,0,0,1] }
         ]
     },
     {
