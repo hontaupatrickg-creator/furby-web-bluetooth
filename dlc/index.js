@@ -36,10 +36,10 @@
         ]
     },
     {
-        "file": "BADAPEN.dlc", 
+        "file": "BADAPEN.dlc ", 
         "title": "Bad apple (english only) ",
         "buttons": [
-            { "title": "BAD APPLE ", "action": [75,0,0,3] }
+            { "title": "BAD APPLE ", "action": [75,0,0,0] }
         ]
     }
 ]
