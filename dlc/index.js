@@ -37,9 +37,9 @@
     },
     {
         "file": " ", 
-        "title": " ",
+        "title": "Bad apple (english only) ",
         "buttons": [
-            { "title": "Pirate ", "action": [75,0,0,3] }
+            { "title": "BAD APPLE ", "action": [75,0,0,3] }
         ]
     }
 ]
