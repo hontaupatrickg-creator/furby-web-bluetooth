@@ -21,6 +21,13 @@
         ]
     },
     { 
+        "file": "FPEENG.dlc", 
+        "title": "FPE (english only) ",
+        "buttons": [
+            { "title": "FPE ", "action": [75,0,0,0] }
+        ]
+    },
+    { 
         "file": "hacked.dlc", 
         "title": "HACKED (english only)",
         "buttons": [
